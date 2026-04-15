@@ -11,3 +11,4 @@ Thumbs.db
 .env
 .env.*
 *.log
+docs/05_checklist_github.md
